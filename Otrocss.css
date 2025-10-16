@@ -1,0 +1,12 @@
+div p{
+    color: greenyellow;
+}
+h2 + p{
+    color:red;
+}
+h2 ~ p{
+    color: green;
+}
+body {
+    background-color:bisque;
+}

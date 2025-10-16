@@ -1,0 +1,27 @@
+li:nth-child(odd) label {
+    color: grey;
+}
+
+label::before {
+    content: "---> ";
+}
+
+label:hover {
+    background-color: grey; /* Un gris claro para el fondo */
+    cursor: pointer;
+}
+
+label::after {
+    content: " <---";
+}
+
+input[type="checkbox"]:checked ~ label::after {
+    content: " \\/"; /* Muestra el carácter `\/` al final */
+    font-weight: bold;
+}
+body{
+    background-color: bisque;
+}
+ol{
+    border: 10px solid red;
+}
